@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://b1g305ktf7i75"]
+
+[ext_resource type="Texture2D" uid="uid://bht1qp4sfx41l" path="res://icon.svg" id="1_if0pr"]
+[ext_resource type="Script" uid="uid://c5cie6iasxge7" path="res://components/chat_screen/chat_screen.gd" id="1_wnh3q"]
+[ext_resource type="PackedScene" uid="uid://cdnc2f1b8ius5" path="res://components/chat_screen/date_tag.tscn" id="2_k2gr6"]
+[ext_resource type="Texture2D" uid="uid://cbwpc3fqa6jcf" path="res://icons/send.svg" id="2_ow5v0"]
+[ext_resource type="PackedScene" uid="uid://b02cugej31j8t" path="res://components/chat_screen/self_user_message.tscn" id="4_bbu5c"]
+
+[node name="ChatScreen" type="Control" unique_id=562004734 node_paths=PackedStringArray("chat_v_box_container")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wnh3q")
+chat_v_box_container = NodePath("VBoxContainer/Panel2/VBoxContainer/MarginContainer/ScrollContainer/ChatVBoxContainer")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1204270532]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Panel" type="Panel" parent="VBoxContainer" unique_id=1367997680]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_type_variation = &"PanelPrimaryTop"
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/Panel" unique_id=194536152]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_right = 50
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Panel/MarginContainer" unique_id=1632564536]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=1347125014]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("1_if0pr")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=591315621]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=878936327]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="User" type="Label" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=802127260]
+layout_mode = 2
+theme_type_variation = &"LabelBold"
+text = "User"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=628436848]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="StatusImage" type="Panel" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=997355840]
+custom_minimum_size = Vector2(6, 6)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_type_variation = &"StatusOnline"
+
+[node name="StatusText" type="Label" parent="VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1778570770]
+layout_mode = 2
+theme_type_variation = &"LabelListHeader"
+theme_override_font_sizes/font_size = 10
+text = "ONLINE"
+
+[node name="Panel2" type="Panel" parent="VBoxContainer" unique_id=210107224]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"PanelPrimary"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Panel2" unique_id=880377501]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/Panel2/VBoxContainer" unique_id=1866026736]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/Panel2/VBoxContainer/MarginContainer" unique_id=1931645377]
+layout_mode = 2
+
+[node name="ChatVBoxContainer" type="VBoxContainer" parent="VBoxContainer/Panel2/VBoxContainer/MarginContainer/ScrollContainer" unique_id=1339958468]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="DateTag" parent="VBoxContainer/Panel2/VBoxContainer/MarginContainer/ScrollContainer/ChatVBoxContainer" unique_id=134494513 instance=ExtResource("2_k2gr6")]
+layout_mode = 2
+today = true
+
+[node name="SelfUserMessage" parent="VBoxContainer/Panel2/VBoxContainer/MarginContainer/ScrollContainer/ChatVBoxContainer" unique_id=871116243 instance=ExtResource("4_bbu5c")]
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer/Panel2/VBoxContainer" unique_id=1032717638]
+custom_minimum_size = Vector2(0, 142)
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Panel2/VBoxContainer/MarginContainer2" unique_id=409045979]
+layout_mode = 2
+theme_type_variation = &"LineEditMessageSend"
+placeholder_text = "Send message to User..."
+
+[node name="Button" type="Button" parent="VBoxContainer/Panel2/VBoxContainer/MarginContainer2/LineEdit" unique_id=1477375753]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -51.0
+offset_top = -21.0
+offset_right = -10.0
+offset_bottom = 21.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSend"
+icon = ExtResource("2_ow5v0")
+icon_alignment = 1
+expand_icon = true

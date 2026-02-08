@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bwdsdjbmhu1c6"]
+
+[ext_resource type="PackedScene" uid="uid://cxhtbsb4strqq" path="res://components/sidebar.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bcd3o78f2pro" path="res://components/user_list.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://b1g305ktf7i75" path="res://components/chat_screen/chat_screen.tscn" id="2_h2yge"]
+
+[node name="Main" type="Control" unique_id=266387235]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sidebar" parent="." unique_id=938312948 instance=ExtResource("1_ig7tw")]
+layout_mode = 1
+offset_right = 63.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1735065021]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -63.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Panel" type="PanelContainer" parent="HBoxContainer" unique_id=1236330352]
+layout_direction = 2
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"PanelPrimary"
+
+[node name="ChatScreen" parent="HBoxContainer/Panel" unique_id=562004734 instance=ExtResource("2_h2yge")]
+layout_mode = 2
+
+[node name="UserList" parent="HBoxContainer" unique_id=1218840211 instance=ExtResource("2_0xm2m")]
+z_index = 1
+layout_direction = 2
+layout_mode = 2

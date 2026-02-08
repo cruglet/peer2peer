@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b02cugej31j8t"]
+
+[ext_resource type="Script" uid="uid://bk45m1d572mnq" path="res://components/chat_screen/self_user_message.gd" id="1_ar2k4"]
+[ext_resource type="Texture2D" uid="uid://cbwpc3fqa6jcf" path="res://icons/send.svg" id="2_5kxpl"]
+
+[node name="VBoxContainer" type="VBoxContainer" unique_id=1536276676 node_paths=PackedStringArray("_panel_container", "_status_container", "_content")]
+offset_right = 51.0
+offset_bottom = 38.0
+size_flags_horizontal = 8
+theme_override_constants/separation = 5
+script = ExtResource("1_ar2k4")
+_panel_container = NodePath("SelfUserMessage")
+_status_container = NodePath("StatusContainer")
+_content = NodePath("SelfUserMessage/MarginContainer/Content")
+
+[node name="SelfUserMessage" type="PanelContainer" parent="." unique_id=871116243]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"PanelSentMessageBottom"
+
+[node name="MarginContainer" type="MarginContainer" parent="SelfUserMessage" unique_id=1714602042]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 9
+
+[node name="Content" type="Label" parent="SelfUserMessage/MarginContainer" unique_id=167086305]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "This is a test message"
+
+[node name="StatusContainer" type="HBoxContainer" parent="." unique_id=862298515]
+visible = false
+modulate = Color(1, 1, 1, 0.19607843)
+layout_mode = 2
+alignment = 2
+
+[node name="Timestamp" type="Label" parent="StatusContainer" unique_id=609694284]
+layout_mode = 2
+theme_type_variation = &"LabelBold"
+theme_override_font_sizes/font_size = 12
+text = "10:41 AM"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="StatusContainer" unique_id=323558419]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("2_5kxpl")
+expand_mode = 1
+stretch_mode = 5

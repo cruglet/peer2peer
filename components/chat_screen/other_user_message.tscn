@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cnvdecv056tsr"]
+
+[ext_resource type="Script" uid="uid://b4gqwi8fwsod1" path="res://components/chat_screen/other_user_message.gd" id="1_t424v"]
+
+[node name="OtherUserMessage" type="VBoxContainer" unique_id=1536276676 node_paths=PackedStringArray("_panel_container", "_status_container", "_content")]
+offset_right = 192.0
+offset_bottom = 38.0
+size_flags_horizontal = 0
+theme_override_constants/separation = 5
+script = ExtResource("1_t424v")
+_panel_container = NodePath("PanelContainer")
+_status_container = NodePath("StatusContainer")
+_content = NodePath("PanelContainer/MarginContainer/Content")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=871116243]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"PanelReceivedMessage"
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1714602042]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 9
+
+[node name="Content" type="Label" parent="PanelContainer/MarginContainer" unique_id=167086305]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "This is a test message"
+
+[node name="StatusContainer" type="HBoxContainer" parent="." unique_id=862298515]
+modulate = Color(1, 1, 1, 0.19607843)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="StatusContainer" unique_id=1671834860]
+layout_mode = 2
+
+[node name="Timestamp" type="Label" parent="StatusContainer" unique_id=609694284]
+layout_mode = 2
+theme_type_variation = &"LabelBold"
+theme_override_font_sizes/font_size = 12
+text = "10:41 AM"
+vertical_alignment = 2

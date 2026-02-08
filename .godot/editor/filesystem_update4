@@ -1,0 +1,16 @@
+res://components/user_list.tscn
+res://dark.tres
+res://main.tscn
+res://components/chat_screen.tscn
+res://components/chat_screen/chat_screen.tscn
+res://components/chat_screen/date_tag.tscn
+res://components/chat_screen/date_tag.gd
+res://components/chat_screen/chat_screen.gd
+res://components/chat_screen/other_user_message.tscn
+res://components/chat_screen/self_user_message.tscn
+res://components/chat_screen/self_user_message.gd
+res://classes/user.gd
+res://util/uuid.gd
+res://util/p2p.gd
+res://components/chat_screen/other_user_message.gd
+res://components/chat_screen/base_user_message.gd

@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://cxhtbsb4strqq"]
+
+[ext_resource type="Script" uid="uid://b7d2o8sesraky" path="res://components/sidebar.gd" id="1_vswer"]
+[ext_resource type="Texture2D" uid="uid://i8hqokcaat83" path="res://icons/message.svg" id="2_jky3n"]
+[ext_resource type="Texture2D" uid="uid://q46qmh5lgu5g" path="res://icons/network.svg" id="3_m7gil"]
+[ext_resource type="Texture2D" uid="uid://dlox42gvco8sc" path="res://icons/people.svg" id="4_u8xrt"]
+[ext_resource type="Texture2D" uid="uid://cmy42fann2j5m" path="res://icons/settings.svg" id="5_uugwm"]
+
+[node name="Sidebar" type="PanelContainer" unique_id=938312948]
+custom_minimum_size = Vector2(63, 0)
+anchors_preset = 9
+anchor_bottom = 1.0
+grow_vertical = 2
+theme_type_variation = &"PanelSidebar"
+script = ExtResource("1_vswer")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=627974850]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Control" type="Control" parent="VBoxContainer" unique_id=34110531]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="Button6" type="Button" parent="VBoxContainer" unique_id=1300982519]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSidebar"
+toggle_mode = true
+text = "Logo"
+text_overrun_behavior = 1
+clip_text = true
+icon_alignment = 1
+
+[node name="Control6" type="Control" parent="VBoxContainer" unique_id=847711955]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1640400634]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSidebar"
+toggle_mode = true
+button_pressed = true
+icon = ExtResource("2_jky3n")
+icon_alignment = 1
+
+[node name="Control2" type="Control" parent="VBoxContainer" unique_id=480350906]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=720875468]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSidebar"
+toggle_mode = true
+icon = ExtResource("3_m7gil")
+icon_alignment = 1
+
+[node name="Control3" type="Control" parent="VBoxContainer" unique_id=545292551]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=687249055]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSidebar"
+toggle_mode = true
+icon = ExtResource("4_u8xrt")
+icon_alignment = 1
+
+[node name="Spacer" type="Control" parent="VBoxContainer" unique_id=1023459646]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button5" type="Button" parent="VBoxContainer" unique_id=1692109461]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSidebar"
+toggle_mode = true
+icon = ExtResource("5_uugwm")
+icon_alignment = 1
+
+[node name="Control5" type="Control" parent="VBoxContainer" unique_id=1769097404]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=657367738]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSidebar"
+toggle_mode = true
+text = "Pr"
+text_overrun_behavior = 1
+clip_text = true
+icon_alignment = 1
+
+[node name="Control4" type="Control" parent="VBoxContainer" unique_id=1200981127]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2

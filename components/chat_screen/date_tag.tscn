@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cdnc2f1b8ius5"]
+
+[ext_resource type="Script" uid="uid://boimybs7vyjan" path="res://components/chat_screen/date_tag.gd" id="1_ci41f"]
+
+[node name="DateTag" type="VBoxContainer" unique_id=338326412 node_paths=PackedStringArray("_date_label")]
+offset_right = 94.0
+offset_bottom = 25.0
+script = ExtResource("1_ci41f")
+_date_label = NodePath("DateTagPanel/DateLabel")
+
+[node name="Control" type="Control" parent="." unique_id=1880378407]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="DateTagPanel" type="PanelContainer" parent="." unique_id=134494513]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_type_variation = &"PanelDateTag"
+
+[node name="DateLabel" type="Label" parent="DateTagPanel" unique_id=1676406247]
+layout_mode = 2
+theme_type_variation = &"LabelListHeader"
+theme_override_font_sizes/font_size = 10
+text = "JAN 1, 2026"
+
+[node name="Control2" type="Control" parent="." unique_id=631552859]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
