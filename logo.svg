@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 96 96"
+   role="img"
+   aria-label="peer2peer logo"
+   version="1.1"
+   id="svg6"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3">
+    <linearGradient
+       id="linearGradient13"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#6D7CFF"
+         id="stop12"
+         style="stop-color:#2563eb;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#4E5DFF"
+         id="stop13"
+         style="stop-color:#2563eb;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient11"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#6D7CFF"
+         id="stop10"
+         style="stop-color:#2563eb;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#4E5DFF"
+         id="stop11"
+         style="stop-color:#2563eb;stop-opacity:1;" />
+    </linearGradient>
+    <!-- Soft glow -->
+    <filter
+       id="glow"
+       x="-0.2364"
+       y="-0.22666667"
+       width="1.4728"
+       height="1.4533333">
+      <feGaussianBlur
+         stdDeviation="1.773 1.7"
+         result="blur"
+         id="feGaussianBlur1" />
+      <feMerge
+         id="feMerge2">
+        <feMergeNode
+           in="blur"
+           id="feMergeNode1" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2" />
+      </feMerge>
+    </filter>
+    <!-- Gradient (used everywhere except markers) -->
+    <linearGradient
+       id="p2pGradient"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#6D7CFF"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#4E5DFF"
+         id="stop3" />
+    </linearGradient>
+    <!-- Inkscape-safe arrowhead (NO gradient) -->
+    <marker
+       id="arrowSoft-7"
+       viewBox="0 0 10 10"
+       refX="1"
+       refY="5"
+       markerWidth="4"
+       markerHeight="4"
+       orient="auto"
+       markerUnits="strokeWidth">
+      <path
+         d="M 0,2 7,5 0,8 Z"
+         fill="#4e5dff"
+         id="path3-5" />
+    </marker>
+    <filter
+       id="glow-3"
+       x="-0.28569087"
+       y="-0.89909146"
+       width="1.7845664"
+       height="2.8056799">
+      <feGaussianBlur
+         stdDeviation="1.773 1.7"
+         result="blur"
+         id="feGaussianBlur1-5" />
+      <feMerge
+         id="feMerge2-6">
+        <feMergeNode
+           in="blur"
+           id="feMergeNode1-2" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2-9" />
+      </feMerge>
+    </filter>
+    <linearGradient
+       xlink:href="#p2pGradient"
+       id="linearGradient7"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.1268724,0,0,0.88741194,-1.1066186,11.512623)"
+       x1="24.847534"
+       y1="27.044937"
+       x2="37.058323"
+       y2="34.217991" />
+    <linearGradient
+       xlink:href="#linearGradient13"
+       id="linearGradient9"
+       x1="87.649391"
+       y1="2.4008911"
+       x2="133.43971"
+       y2="48.191208"
+       gradientTransform="scale(0.57895211,1.7272586)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       xlink:href="#linearGradient11"
+       id="linearGradient10"
+       x1="32.377117"
+       y1="2.4008911"
+       x2="78.167435"
+       y2="48.191208"
+       gradientTransform="scale(0.57895211,1.7272586)"
+       gradientUnits="userSpaceOnUse" />
+    <marker
+       id="arrowSoft-7-3"
+       viewBox="0 0 10 10"
+       refX="1"
+       refY="5"
+       markerWidth="4"
+       markerHeight="4"
+       orient="auto"
+       markerUnits="strokeWidth">
+      <path
+         d="M 0,2 7,5 0,8 Z"
+         fill="#4e5dff"
+         id="path3-5-6" />
+    </marker>
+    <filter
+       id="glow-3-0"
+       x="-0.28569087"
+       y="-0.89909146"
+       width="1.7845664"
+       height="2.8056799">
+      <feGaussianBlur
+         stdDeviation="1.773 1.7"
+         result="blur"
+         id="feGaussianBlur1-5-6" />
+      <feMerge
+         id="feMerge2-6-2">
+        <feMergeNode
+           in="blur"
+           id="feMergeNode1-2-6" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2-9-1" />
+      </feMerge>
+    </filter>
+    <linearGradient
+       xlink:href="#p2pGradient"
+       id="linearGradient1"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.1268724,0,0,0.88741194,-1.1066186,11.512623)"
+       x1="24.847534"
+       y1="27.044937"
+       x2="37.058323"
+       y2="34.217991" />
+  </defs>
+  <!-- Top arc (left -> right) -->
+  <path
+     d="m 36.27171,57.435171 c 6.297469,-7.423605 14.640472,-7.542177 20.144851,-3.482684"
+     fill="none"
+     stroke="url(#p2pGradient)"
+     stroke-width="3"
+     stroke-linecap="round"
+     marker-end="url(#arrowSoft-7)"
+     filter="url(#glow)"
+     id="path4-2"
+     style="stroke:url(#linearGradient7);marker-end:url(#arrowSoft-7);filter:url(#glow-3)"
+     transform="matrix(-1.5076812,0,0,-1.5076812,121.68098,151.93536)" />
+  <path
+     d="m 36.27171,57.435171 c 6.297469,-7.423605 14.640472,-7.542177 20.144851,-3.482684"
+     fill="none"
+     stroke="url(#p2pGradient)"
+     stroke-width="3"
+     stroke-linecap="round"
+     marker-end="url(#arrowSoft-7-3)"
+     filter="url(#glow)"
+     id="path4-2-9"
+     style="stroke:url(#linearGradient1);marker-end:url(#arrowSoft-7-3);filter:url(#glow-3-0)"
+     transform="matrix(1.5076812,0,0,1.5076812,-25.009171,-55.985486)" />
+  <!-- Bottom arc (right -> left) -->
+  <!-- Peers -->
+  <circle
+     cx="32"
+     cy="48"
+     r="9"
+     fill="url(#p2pGradient)"
+     filter="url(#glow)"
+     id="circle5"
+     style="fill:url(#linearGradient10)"
+     transform="matrix(1.5076812,0,0,1.5076812,-24.368699,-24.815033)" />
+  <circle
+     cx="64"
+     cy="48"
+     r="9"
+     fill="url(#p2pGradient)"
+     filter="url(#glow)"
+     id="circle6"
+     style="fill:url(#linearGradient9)"
+     transform="matrix(1.5076812,0,0,1.5076812,-24.368699,-24.815033)" />
+</svg>

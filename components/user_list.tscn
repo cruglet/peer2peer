@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bcd3o78f2pro"]
+[gd_scene format=3 uid="uid://dk2r8yvfr7vts"]
 
 [ext_resource type="Texture2D" uid="uid://bksy466reyrl0" path="res://icons/collapse.svg" id="1_ewos3"]
 [ext_resource type="Script" uid="uid://dhsf5xaw4hp3b" path="res://components/user_list.gd" id="1_met3l"]
